@@ -1,0 +1,14 @@
+{
+  "name": "ms-td-04-bolo",
+  "private": true,
+  "description": "TD-04 Bolo. Static site; the build copies three.js, GSAP, Lenis and the fonts from npm so the deploy carries only our own files.",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": {
+    "three": "0.159.0",
+    "gsap": "3.13.0",
+    "lenis": "1.3.4",
+    "@fontsource-variable/sora": "5.3.1",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "@fontsource/jetbrains-mono": "5.3.1"
+  }
+}
